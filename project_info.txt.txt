@@ -1,0 +1,34 @@
+Project Name:
+KKBOX Customer Churn Analytics Dashboard
+
+Objective:
+Analyze customer demographics, engagement, subscription behavior, and churn patterns using Python and Power BI to generate actionable business insights.
+
+Dataset:
+KKBOX Churn Prediction Challenge Dataset
+
+Records:
+725,736 Customers
+18M+ User Activity Records
+
+Tools:
+Python, Pandas, NumPy, Power BI, DAX, Power Query, Streamlit
+
+Dashboard Pages:
+1. Executive Overview
+2. Customer Insights
+3. Churn Analysis
+
+Major Findings:
+- Overall churn rate remains relatively low.
+- Auto-Renew customers have significantly better retention.
+- Web Browser is the largest acquisition channel.
+- Customers aged 26–35 form the largest known customer segment.
+- Long-tenure customers show higher retention.
+- Customer registrations are concentrated in a few major cities.
+
+Recommendations:
+- Increase Auto-Renew adoption.
+- Improve onboarding for new subscribers.
+- Target younger customers with retention campaigns.
+- Focus marketing on high-performing acquisition channels.

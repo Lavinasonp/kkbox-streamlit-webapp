@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+/* Base Styles */
+:root {
+    --primary-color: #00e5ff;
+    --secondary-color: #00b4d8;
+    --bg-color: #0a192f;
+    --card-bg: rgba(16, 33, 62, 0.7);
+    --text-main: #e6f1ff;
+    --text-muted: #8892b0;
+    --glass-border: rgba(255, 255, 255, 0.1);
+}
+
+[data-theme="light"] {
+    --primary-color: #0077b6;
+    --secondary-color: #0096c7;
+    --bg-color: #f8f9fa;
+    --card-bg: rgba(255, 255, 255, 0.8);
+    --text-main: #2b2d42;
+    --text-muted: #6c757d;
+    --glass-border: rgba(0, 0, 0, 0.1);
+}
+
+* {
+    font-family: 'Outfit', sans-serif !important;
+}
+
+/* Hide default Streamlit elements */
+#MainMenu {visibility: hidden;}
+header {visibility: hidden;}
+footer {visibility: hidden;}
+.stDeployButton {display:none;}
+.stApp {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+}
+
+/* Glassmorphism Cards */
+.glass-card {
+    background: var(--card-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    transition: transform 0.2s ease;
+}
+.glass-card:hover {
+    transform: translateY(-2px);
+}
+
+/* Dashboard Images */
+.dashboard-img {
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    width: 100%;
+}
+
+/* Buttons */
+.cta-button {
+    background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+    color: #0a192f;
+    padding: 12px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-block;
+    transition: opacity 0.3s;
+    border: none;
+    cursor: pointer;
+}
+.cta-button:hover {
+    opacity: 0.9;
+    color: #0a192f !important;
+}
+.cta-button.secondary {
+    background: transparent;
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+}
+.cta-button.secondary:hover {
+    background: rgba(0, 229, 255, 0.1);
+    color: var(--primary-color) !important;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+    color: var(--text-main) !important;
+}
+p, span, li {
+    color: var(--text-muted);
+}
